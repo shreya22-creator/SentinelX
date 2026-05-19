@@ -1,4 +1,4 @@
-# SentinelX: SOC based Monitoring System
+# SentinelX: SOC based Alert Detection and Prevention System
 
 ## Project Overview
 SentinelX is a cybersecurity monitoring, intrusion detection and prevention system developed using Java, MySQL, HTML, CSS, and JavaScript. The system detects suspicious activities from log files, prevents malicious access attempts, stores alerts in a database, and displays them through an interactive dashboard.
